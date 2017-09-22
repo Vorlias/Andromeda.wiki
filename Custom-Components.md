@@ -1,4 +1,4 @@
-Low-level components
+Creating Low-level components
 ===
 Components in Andromeda2D are special classes that can be added to Entities to give a purpose.
 
@@ -46,7 +46,7 @@ Components with this interface get a method that is called when the parent entit
 void OnDestroy();
 ```
 
-High-level Components
+Creating High-level Components
 =========
 There are higher level abstract component classes, using the above interfaces added to Andromeda2D which you can also use to implement your components.
 
