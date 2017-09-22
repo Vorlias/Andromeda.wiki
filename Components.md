@@ -80,7 +80,7 @@ public abstract class UIComponent : Component, IRenderableComponent, IUpdatableC
 ## UIInteractable
 An extension of UIComponent that also handles user interaction (such as mouse clicks)
 ```cs
-public abstract class UIInteractable : UIComponent, IComponentEventListene
+public abstract class UIInteractable : UIComponent, IComponentEventListener
 {
     public Vector2f AbsoluteSize { get; }
     public Vector2f AbsolutePosition { get; }
